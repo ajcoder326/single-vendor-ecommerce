@@ -1,0 +1,10 @@
+{
+    "id": "yourcompany/product-video",
+    "name": "Product Video",
+    "namespace": "YourCompany\\ProductVideo\\",
+    "provider": "YourCompany\\ProductVideo\\Providers\\ProductVideoServiceProvider",
+    "author": "Your Company",
+    "url": "https://yourcompany.com",
+    "version": "1.0.0",
+    "description": "Add video support to products with media manager integration"
+}

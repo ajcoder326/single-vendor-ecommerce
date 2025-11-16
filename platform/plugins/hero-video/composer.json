@@ -1,0 +1,13 @@
+{
+    "name": "botble/hero-video",
+    "description": "Hero Video Background Plugin for Botble CMS",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Botble\\HeroVideo\\": "src/"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

@@ -1,0 +1,9 @@
+{
+    "name": "Hero Video",
+    "namespace": "Botble\\HeroVideo\\",
+    "provider": "Botble\\HeroVideo\\Providers\\HeroVideoServiceProvider",
+    "author": "Your Company",
+    "url": "https://yourcompany.com",
+    "version": "1.0.0",
+    "description": "Create beautiful hero video backgrounds with text overlays and call-to-action buttons"
+}
